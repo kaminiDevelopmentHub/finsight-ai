@@ -1,4 +1,5 @@
 import Sidebar from "./Sidebar";
+import Header from "./Header";
 
 export default function DashboardLayout({
   children,
@@ -9,9 +10,11 @@ export default function DashboardLayout({
     <div className="flex">
       <Sidebar />
 
-      <main className="flex-1 bg-slate-100 min-h-screen">
+      <div className="flex-1 min-h-screen bg-slate-100">
+        <Header />
+
         {children}
-      </main>
+      </div>
     </div>
   );
 }
