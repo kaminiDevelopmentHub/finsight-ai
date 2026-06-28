@@ -1,36 +1,179 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 FinSight AI - Smart Banking & Wealth Management Dashboard
 
-## Getting Started
+A modern fintech dashboard built using the latest React ecosystem to demonstrate enterprise frontend architecture, scalable component design, state management, and data visualization.
 
-First, run the development server:
+## 📖 Overview
+
+FinSight AI is a responsive banking and wealth management dashboard that provides users with a unified view of their financial portfolio, transactions, income, expenses, and analytics.
+
+This project was built to gain hands-on experience with modern frontend technologies and follows scalable architecture patterns commonly used in enterprise applications.
+
+---
+
+## ✨ Features
+
+* 📊 Financial Dashboard
+* 💰 Portfolio Management
+* 💳 Recent Transactions
+* 📈 Income vs Expense Analytics
+* 📉 Interactive Charts using Recharts
+* 📱 Fully Responsive Layout
+* 🎯 Reusable Component Architecture
+* ⚡ Redux Toolkit State Management
+* 🎨 Modern UI with Tailwind CSS
+* 🔔 Dashboard Header & Navigation
+* 📂 Feature-Based Project Structure
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React.js
+* Next.js (App Router)
+* TypeScript
+* Tailwind CSS
+
+### State Management
+
+* Redux Toolkit
+* React Redux
+
+### Charts & UI
+
+* Recharts
+* React Icons
+
+### API (In Progress)
+
+* GraphQL
+* Apollo Client
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+* npm
+
+---
+
+## 📁 Project Structure
+
+```text
+src
+├── app
+├── components
+│   ├── cards
+│   ├── charts
+│   ├── common
+│   └── layout
+├── features
+├── graphql
+├── hooks
+├── services
+├── store
+│   └── slices
+├── types
+└── utils
+```
+
+---
+
+## 📸 Current Modules
+
+* Dashboard
+* Portfolio
+* Analytics (UI)
+* Settings (UI)
+* Sidebar Navigation
+* Header
+* Dashboard Cards
+* Transaction Table
+* Financial Charts
+* Responsive Layout
+
+---
+
+## 🚀 Upcoming Enhancements
+
+* GraphQL Integration
+* Apollo Client
+* Live Financial Data
+* Authentication
+* Dark Mode
+* Unit Testing (Jest & React Testing Library)
+* GCP Deployment
+* Performance Optimization
+* CI/CD Pipeline
+
+---
+
+## ▶️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kaminiDevelopmentHub/finsight-ai.git
+```
+
+Navigate to the project:
+
+```bash
+cd finsight-ai
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Dashboard:
 
-## Learn More
+```
+http://localhost:3000/dashboard
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Learning Objectives
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project demonstrates practical experience with:
 
-## Deploy on Vercel
+* Modern React Development
+* Next.js App Router
+* Component-Based Architecture
+* Enterprise Folder Structure
+* Redux Toolkit
+* Responsive UI Design
+* Data Visualization
+* Scalable Frontend Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👩‍💻 Author
+
+**Kamini Parmar**
+
+Senior Frontend Lead | React.js | Next.js | TypeScript | Redux Toolkit | UI Architecture
+
+GitHub:
+https://github.com/kaminiDevelopmentHub
+
+---
+
+⭐ If you found this project useful, feel free to star the repository.
